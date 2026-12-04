@@ -1,0 +1,14 @@
+# Streak Cut backend — Python 3.13
+# Web / API
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.18
+
+# Engine (vendored NeonClipping, see app/engine and docs/ENGINE_AUDIT.md)
+numpy>=1.26,<3
+Pillow>=10
+opencv-python-headless>=4.9
+faster-whisper>=1.2,<2
+av>=11,<19
+static-ffmpeg                  # fallback FFmpeg when none is installed; check its build's licence before redistributing
+yt-dlp[default]==2026.10.26    # pinned on purpose; update deliberately, never at import time
